@@ -1,0 +1,237 @@
+        body{
+            padding: 0px;
+            margin: 0px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+        header{
+            display: flex;
+            display: 60px ;
+            border-bottom: 0px 0px 3px 0px solid gray; 
+            align-items: center;
+        }
+        .logo{
+            flex: 1;
+            padding-left: 50px;
+            font-size: 30px;
+        }
+        .menu{
+            flex: 5;
+            display: flex;
+            justify-content:end ;
+        }
+        .menu a{
+            text-decoration: none;
+            color: black;
+            margin: 0px 30px;
+            
+        }
+        .menu a:hover{
+            color: tomato;
+        }
+        .slide{
+            background: url('./chocolate-raspberry-cake-uhd-4k-wallpaper.jpg');
+            height: 500px;
+            background-size: cover;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+        .slide h1{
+            background: black;
+            color: aliceblue;
+            padding: 10px;
+            opacity: 0.7;
+        }
+        section{
+            padding: 50px;
+        }
+        .row{
+            display: flex;
+        }
+        .fourcols{
+            flex: 1;
+            padding: 20px;
+            position: relative;
+
+
+        }
+        .fourcols img{
+            width: 100%;
+            height: 230px;
+        }
+        .fourcols p{
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background-color: black;
+            color: aliceblue;
+            padding: 10px 20px;
+        }
+        footer{
+            background-color: black;
+            color: aliceblue;
+            text-align: right;
+            padding: 3px;
+        }
+        .slide{
+            background: url('./1013606.jpg') no-repeat;
+            height: 500px;
+            background-size: cover;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .slide h1{
+            background: black;
+            color: white ;
+            padding:10px ;
+            opacity: 0.7;
+        }
+        section{
+            padding: 50px;
+        }
+        .row{
+            display: flex;
+        }
+        .fourcol{
+            flex:1;
+            padding:20px ;
+            position: relative;
+        }
+         .fourcol img{
+            width: 100%;
+            height: 230px;
+
+        }
+        .fourcol p{
+            position: absolute;
+            top: 5px;
+            left:20px ;
+            background: tomato;
+            color: aliceblue;
+            padding:10px 20px ;
+        }
+        footer{
+            background-color: black;
+            color: aliceblue;
+            text-align: right;
+            padding: 2px;
+            
+        }
+        /* birthday cake */
+        .fivecols{
+            flex:1;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 1px 1px 1px 1px green;
+            
+        }
+        .fivecols img{
+            width:100%;
+            height:230px;
+
+        }
+        .fivecols p{
+            color: indigo;
+        }
+        .fivecols button{
+            background-color: tomato;
+            color: aliceblue;
+            padding:8px 20px ;
+            border: none;
+        }
+        /* about */
+        .para{
+            text-align: justify;
+            line-height: 33px;
+            text-indent: 30px;
+
+        }
+        .aboutcol{
+            flex:1;
+            padding:15px;
+        }
+        .aboutcol img{
+            width: 100%;
+            height: 250px;
+        }
+        /* Contact Page */
+.contact-section {
+    padding: 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form label {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.contact-form textarea {
+    height: 100px;
+}
+
+.contact-form button {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #a1f0ae;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.contact-info {
+    margin-top: 30px;
+}
+
+/* Service Page */
+.service-section {
+    padding: 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.service-box {
+    background-color: #fff0f0;
+    padding: 15px;
+    border-left: 5px solid #c6e795;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+        @media screen and (max-width: 750px){
+            header{
+                flex-flow: column;
+                height: 80px;
+            }
+            .logo{
+                margin-bottom: 10px;
+            }
+            .menu a{
+                margin:0px 15px;
+            }
+            .slide{
+                height: 350px;
+            }
+            .row{
+                flex-flow: column;
+            }
+            
+        }
